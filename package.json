@@ -1,0 +1,16 @@
+{
+  "name": "book-management-api",
+  "version": "1.0.0",
+  "description": "REST API for managing books",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
